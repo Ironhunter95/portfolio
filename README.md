@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌐 Agile Portfolio Platform
 
-## Getting Started
+A personal portfolio platform showcasing **Full-Stack Projects** and **Agile Scrum Process**.  
+Built with **Next.js, Tailwind CSS, Prisma, Chart.js**.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 📦 Project case studies
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Live Preview
+- Project Description
+- Project Stack
+- Link
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 📋 Scrum showcase for each Project:
 
-## Learn More
+- Public backlog
+- Sprint boards (Kanban style)
+- Burndown charts
+- Daily Scrum logs
+- Sprint reviews (Loom embeds)
+- Retrospectives (Markdown content)
 
-To learn more about Next.js, take a look at the following resources:
+### 🎨 Clean responsive UI with Tailwind CSS
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 🌐 Deployed on Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 📂 Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `/projects` → Project case studies (with live demos + repos)
+- `/scrum` → Scrum boards, burn down charts, sprint details
+- `/about` → Profile, skills, certifications
+- `/contact` → Socials & email
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📊 Scrum Process
+
+- Boards powered by JSON data
+- Retrospectives written in Markdown (`/content/retros`)
+- Burn down charts with Chart.js
+- Sprint review videos embedded from Loom/YouTube
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** Next.js 15 (App Router), React, Tailwind CSS
+- **Data:** Prisma + PostgreSQL
+- **Charts:** Chart.js
+- **Markdown Rendering:** React Markdown + Gray Matter
+- **Deployment:** Vercel
+
+---
+
+## 🌐 Live Demo [Not Live yet]
+
+👉 [mohammedaboukhatwa.dev](https://mohammedaboukhatwa.dev)
+
+---
+
+## 👨‍💻 Author
+
+**Mohammed Aboukhatwa**
+
+- PMP® Certified | Full-Stack Developer | Agile Practitioner
+- [LinkedIn](https://www.linkedin.com/in/Mohammedaboukhatwa/) | [GitHub](https://github.com/ironhunter95)
