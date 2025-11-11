@@ -34,10 +34,21 @@ const developmentSkills = [
 export function Skills() {
   return (
     <section className="relative">
+      <div className="flex flex-col text-center">
+        <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+          Technical
+          <span className="bg-gradient-to-r from-blue-700 via-teal-500 to-lime-300 bg-clip-text text-transparent ml-1">
+            Excellence
+          </span>
+        </h2>
+        <p className="text-xl text-gray-400 max-w-2xl mx-auto">
+          Leveraging cutting-edge technologies to build scalable, performant applications
+        </p>
+      </div>
       <div className="group">
-        <h1 className="py-3 flex items-center grayscale group-hover:grayscale-0 color font-bold bg-gradient-to-r from-blue-600 to-teal-300 bg-clip-text text-transparent before:flex-1 before:border-t text-lg before:border-blue-600 before:me-6 after:flex-1 after:border-t after:border-teal-400 after:ms-6">
+        <h3 className="py-3 flex items-center grayscale group-hover:grayscale-0 color font-bold bg-gradient-to-r from-blue-600 to-teal-300 bg-clip-text text-transparent before:flex-1 before:border-t text-lg before:border-blue-600 before:me-6 after:flex-1 after:border-t after:border-teal-400 after:ms-6">
           Project Management Tools and Techniques
-        </h1>
+        </h3>
         <Marquee
           className="flex w-full"
           pauseOnHover
@@ -51,9 +62,9 @@ export function Skills() {
         </Marquee>
       </div>
       <div className="group">
-        <h1 className="py-3 flex items-center grayscale group-hover:grayscale-0 color font-bold bg-gradient-to-r from-blue-600 to-teal-300 bg-clip-text text-transparent before:flex-1 before:border-t text-lg before:border-blue-600 before:me-6 after:flex-1 after:border-t after:border-teal-400 after:ms-6">
+        <h3 className="py-3 flex items-center grayscale group-hover:grayscale-0 color font-bold bg-gradient-to-r from-blue-600 to-teal-300 bg-clip-text text-transparent before:flex-1 before:border-t text-lg before:border-blue-600 before:me-6 after:flex-1 after:border-t after:border-teal-400 after:ms-6">
           Development Technologies and Frameworks
-        </h1>
+        </h3>
         <Marquee
           className="flex w-full"
           pauseOnHover
