@@ -3,10 +3,10 @@
 import { motion } from 'framer-motion';
 import { useState, useEffect } from 'react';
 import { FaCode } from 'react-icons/fa6';
-import { BsArrowRight, BsLightningChargeFill } from 'react-icons/bs';
+import { BsLightningChargeFill } from 'react-icons/bs';
 import Plasma from '../Elements/Plasma';
 import { MovingBorderBtn } from '../Elements/MovingBorderBtn';
-import { BiArrowToRight, BiUser } from 'react-icons/bi';
+import { BiUser } from 'react-icons/bi';
 import { RiArrowRightLine } from 'react-icons/ri';
 
 export function HeroSection() {
@@ -43,7 +43,7 @@ export function HeroSection() {
   }, []);
 
   return (
-    <section className="min-h-screen flex items-center justify-center relative overflow-hidden bg-[#15171e]">
+    <section className="min-h-screen flex items-center justify-center relative overflow-hidden bg-[#15171e] z-10">
       {/* Plasma Background */}
       <div className="absolute inset-0 z-0">
         <Plasma
